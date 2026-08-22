@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <!-- Copy this file to Local.Build.props, then update these machine-local paths. -->
+    <MySqlRoot>C:\mysql-connector-cpp</MySqlRoot>
+    <MySqlIncludeDir>$(MySqlRoot)\include</MySqlIncludeDir>
+    <MySqlLibraryDir>$(MySqlRoot)\lib64\vs14</MySqlLibraryDir>
+    <MySqlRuntimeDir>$(MySqlRoot)\lib64</MySqlRuntimeDir>
+
+    <OpenSslRoot>C:\Program Files\OpenSSL-Win64</OpenSslRoot>
+    <OpenSslIncludeDir>$(OpenSslRoot)\include</OpenSslIncludeDir>
+    <OpenSslLibraryDir>$(OpenSslRoot)\lib\VC\x64\MD</OpenSslLibraryDir>
+    <OpenSslRuntimeDir>$(OpenSslRoot)\bin</OpenSslRuntimeDir>
+  </PropertyGroup>
+</Project>
